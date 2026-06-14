@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DIGO Budgets</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_graph">Graph</string>
+    <string name="nav_reports">Reports</string>
+    <string name="action_logout">Logout</string>
+    <string name="add_expense">Add expense</string>
+    <string name="add_category">Add category</string>
+</resources>

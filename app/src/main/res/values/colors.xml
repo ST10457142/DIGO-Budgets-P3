@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DIGO Budgets brand palette -->
+    <color name="brand_green">#2E7D32</color>
+    <color name="brand_white">#FFFFFF</color>
+    <color name="brand_red">#D32F2F</color>
+
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_light">#4CAF50</color>
+    <color name="green_dark">#1B5E20</color>
+    <color name="accent">#D32F2F</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#252525</color>
+
+    <!-- Text -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_hint">#616161</color>
+
+    <!-- Semantic -->
+    <color name="success">#2E7D32</color>
+    <color name="error">#D32F2F</color>
+    <color name="warning">#FFC107</color>
+
+    <!-- Required by Material theme -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+</resources>

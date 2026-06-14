@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.digobudgets.ui.login.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_loginFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.digobudgets.ui.dashboard.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/expensesFragment"
+        android:name="com.digobudgets.ui.expenses.ExpensesFragment"
+        android:label="Expenses" />
+
+    <fragment
+        android:id="@+id/categoriesFragment"
+        android:name="com.digobudgets.ui.categories.CategoriesFragment"
+        android:label="Categories" />
+
+    <fragment
+        android:id="@+id/budgetFragment"
+        android:name="com.digobudgets.ui.budget.BudgetFragment"
+        android:label="Budget" />
+
+    <fragment
+        android:id="@+id/graphFragment"
+        android:name="com.digobudgets.ui.graph.GraphFragment"
+        android:label="Graph" />
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.digobudgets.ui.reports.ReportsFragment"
+        android:label="Reports" />
+
+</navigation>
