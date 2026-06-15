@@ -28,4 +28,7 @@ LoginFragment
      GraphFragment -Bar chart per category and goal limit lines<br>
        ReportsFragment <br>
        Links <br>
-       
+       https://github.com/ST10457142/DIGO-Budgets-P3/tree/master 
+       <br>
+       Video <br>
+       https://drive.google.com/file/d/1E7livKFNOEnkGyRlGwmCsVZgslA4_XMt/view?usp=drivesdk
